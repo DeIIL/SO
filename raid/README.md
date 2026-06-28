@@ -59,27 +59,27 @@ Ao executar o `raid_manager.exe`, o programa passa por cinco fases distintas par
 
 ---
 
-## API Usage Reference
+## API
 
 Você pode usar a classe`Raid1Manager` em outros projetos. Esses são os métodos principais:
 
 ```cpp
 #include "raid1.hpp"
 
-// Initialize manager paths
+// Inicializar caminhos do gerenciador
 Raid1Manager raid("disk0.bin", "disk1.bin", "raid1_log.bin");
 
-// Formatting
+// Formatação
 raid.format_disks();
 
 // Crash check & WAL roll-forward recovery (call on boot/init)
 raid.recover();
 
-// Filesystem Operations
+// Operações do sistema de arquivos
 raid.create_file("my_data.bin", 1);
 raid.write_file_data(1, "Secure data storage.");
 std::string content = raid.read_file_data(1);
 
-// Manual Mirror Integrity Checks and Repair
+// Verificações manuais de integridade e reparo do espelho
 raid.verify_all_integrity();
 ```
