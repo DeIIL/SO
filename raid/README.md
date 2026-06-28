@@ -1,9 +1,3 @@
-# RAID-1 Manager with Metadata Inodes
-
-This project implements a simulated **RAID-1 (Mirroring) storage volume** in C++ on top of virtual disks represented by binary files. It guarantees consistency and data durability using a **Write-Ahead Log (WAL)** to prevent the *consistent-update problem* and features an **Inode-based metadata table** for file-to-block mapping.
-
----
-
 ## Como Compilar e Executar
 
 ### Compilação
@@ -67,7 +61,7 @@ Ao executar o `raid_manager.exe`, o programa passa por cinco fases distintas par
 
 ## API Usage Reference
 
-You can integrate `Raid1Manager` into other projects. Here are the core methods:
+Você pode usar a classe`Raid1Manager` em outros projetos. Esses são os métodos principais:
 
 ```cpp
 #include "raid1.hpp"
